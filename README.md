@@ -10,9 +10,9 @@ In service since 10 June 2026. Today is day 174.
 | --- | --- |
 | ☕ Coffee | 161 visits. Card at 0 of 10. 1 free cup in reserve, 31 redeemed. |
 | ☕ Last visit | 14 November 2026 |
-| 📼 Now watching | The Terminal List, S2E1 (9 of 16)<br>House, S3E17 (63 of 177) |
+| 📼 Now watching | House, S3E18 (64 of 177)<br>The Terminal List, S2E1 (9 of 16) |
 | 📼 Last finished | The Celebrity Traitors, 19 episodes. Finished 24 November 2026. |
-| 🎬 Last film | Addams Family Values (1993), 30 September 2026 |
+| 🎬 Last film | Mr. Magoo (1997), 27 November 2026 |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-<sub>Last inspected 30 November 2026 at 00:58 SAST. All in order.</sub>
+<sub>Last inspected 30 November 2026 at 19:05 SAST. All in order.</sub>
