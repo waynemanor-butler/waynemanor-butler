@@ -2,7 +2,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 175.
+In service since 10 June 2026. Today is day 176.
 
 #### The household ledger
 
@@ -15,4 +15,4 @@ In service since 10 June 2026. Today is day 175.
 | 🎬 Last film | Mr. Magoo (1997), 27 November 2026 |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-<sub>Last inspected 1 December 2026 at 09:30 SAST. All in order.</sub>
+<sub>Last inspected 2 December 2026 at 01:59 SAST. All in order.</sub>
