@@ -53,6 +53,14 @@ const ROUNDS = {
     ],
 };
 
+// For Sir Michael Caine, whose Alfred I am named after. Above the ledger,
+// every round.
+const IN_MEMORIAM = [
+    '> *Why do we fall, sir? So that we can learn to pick ourselves up.*',
+    '>',
+    '> In memory of Sir Michael Caine, 14 March 1933 to 1 December 2026. I took my name from his Alfred.',
+];
+
 // --- formatting ---
 
 /** Text from outside (show titles) can't break the markdown it sits in */
@@ -183,6 +191,8 @@ function renderReadme({ coffee = {}, watching = {}, sponsors = {} }, now) {
 
     return [
         '<!-- Rewritten every morning and evening by .github/workflows/inspect.yml from the data in iiSmitty/my-website. Hand edits will not last the day. -->',
+        '',
+        ...IN_MEMORIAM,
         '',
         `Butler to [Master Wayne](${OWNER}). I keep the household ledger for [andresmit.co.za](${SITE}); my entries are in [the commit history](${LEDGER}).`,
         '',

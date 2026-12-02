@@ -42,6 +42,13 @@ test('the date and time are SAST, not UTC', () => {
     assert.match(renderReadme({}, late), /Last inspected 17 November 2026 at 01:30 SAST/);
 });
 
+test('Sir Michael Caine is remembered above the ledger', () => {
+    const readme = renderReadme({}, evening);
+    assert.match(readme, /^> \*Why do we fall, sir\? So that we can learn to pick ourselves up\.\*$/m);
+    assert.match(readme, /^> In memory of Sir Michael Caine, 14 March 1933 to 1 December 2026\./m);
+    assert.ok(readme.indexOf('Sir Michael Caine') < readme.indexOf('Butler to'));
+});
+
 test('his first day is day 1', () => {
     assert.equal(dayOfService(new Date('2026-06-10T08:00:00Z')), 1);
 });
