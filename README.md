@@ -29,4 +29,4 @@ In service since 10 June 2026. Today is day 176, and my log runs to 35 entries.
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 6 days |
 
-<sub>Last inspected 2 December 2026 at 10:56 SAST. All in order.</sub>
+<sub>Last inspected 2 December 2026 at 11:09 SAST. All in order.</sub>
