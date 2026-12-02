@@ -105,3 +105,68 @@ test('the morning round has its own lines, and evening is the default', () => {
     assert.equal(commitMessage(evening), commitMessage(evening, 'evening'));
     assert.equal(commitMessage(evening, undefined), commitMessage(evening, 'evening'));
 });
+
+// --- the Spotify row and his own records (data/ledger in iiSmitty/my-website) ---
+
+const spotify = {
+    topArtists: [{ name: 'Francois van Coke' }, { name: 'Ramones' }],
+    topTracks: [{ name: 'Nagmerries (Bye Bye Baby)', artist: 'Francois van Coke' }],
+};
+const ledgers = {
+    coffee: {
+        entries: 17,
+        visitsByMonth: { '2026-06': 3, '2026-07': 5, '2026-08': 5, '2026-11': 1 },
+        longestGap: { days: 88, endedAt: '2025-12-24T08:19:34.000Z' },
+        lastSubject: '☕ Card stamped, 2/10. The usual, I presume?',
+        lastEntryAt: '2026-11-14T15:00:00.000Z',
+    },
+    watching: {
+        entries: 15, seriesFinished: 1,
+        lastSubject: '📼 House S3E16 watched. Just one more, I presume?',
+        lastEntryAt: '2026-11-16T02:00:00.000Z',
+    },
+    sponsors: { entries: 0 },
+    spotify: {
+        entries: 2,
+        reign: { artist: 'Francois van Coke', since: '2026-11-02T15:28:45.206Z' },
+        longestReign: { artist: 'Ramones', since: '2026-10-01T00:00:00Z', days: 9 },
+    },
+};
+
+test('the gramophone names the top artist, how long they have held it, and the most played track', () => {
+    const readme = renderReadme({ spotify, ledgers }, evening);
+    assert.match(readme, /\| 🎧 On the gramophone \| Francois van Coke, at the top since 2 November 2026\. Most played: Nagmerries \(Bye Bye Baby\)\. \|/);
+    const other = renderReadme({ spotify: { ...spotify, topTracks: [{ name: 'Pyro', artist: 'Kings of Leon' }] } }, evening);
+    assert.match(other, /\| 🎧 On the gramophone \| Francois van Coke\. Most played: Pyro by Kings of Leon\. \|/);
+    assert.doesNotMatch(renderReadme({ spotify: {} }, evening), /gramophone/);
+});
+
+test('his log counts entries across every ledger', () => {
+    assert.match(renderReadme({ ledgers }, evening), /Today is day 160, and my log runs to 34 entries\./);
+    assert.match(renderReadme({}, evening), /Today is day 160\./);
+});
+
+test('his latest remark is quoted from whichever ledger wrote last, without its emoji', () => {
+    const readme = renderReadme({ ledgers }, evening);
+    assert.match(readme, /^My latest remark, 16 November 2026: \*House S3E16 watched\. Just one more, I presume\?\*$/m);
+    // Ledgers from before the subject was remembered say nothing
+    assert.doesNotMatch(renderReadme({ ledgers: { coffee: { entries: 3 } } }, evening), /latest remark/);
+});
+
+test('the records, with the current run at the top counted to today', () => {
+    const readme = renderReadme({ ledgers }, evening);
+    assert.match(readme, /#### For the record/);
+    // A tie goes to the month that set the record first
+    assert.match(readme, /\| ☕ Busiest month \| 5 visits, July 2026 \|/);
+    assert.match(readme, /\| ☕ Longest away \| 88 days, ending 24 December 2025 \|/);
+    assert.match(readme, /\| 📼 Series seen through \| 1, since I began keeping count \|/);
+    assert.match(readme, /\| 🎧 Longest at the top \| Francois van Coke, 14 days \|/);
+    const shortReign = { ...ledgers.spotify, reign: { artist: 'Francois van Coke', since: '2026-11-14T17:00:00Z' } };
+    assert.match(renderReadme({ ledgers: { spotify: shortReign } }, evening), /\| 🎧 Longest at the top \| Ramones, 9 days \|/);
+});
+
+test('no ledgers, no records section', () => {
+    const readme = renderReadme({}, evening);
+    assert.doesNotMatch(readme, /For the record|latest remark/);
+    assert.doesNotMatch(readme, /undefined|NaN|null/);
+});
