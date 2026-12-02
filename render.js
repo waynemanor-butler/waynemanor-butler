@@ -182,15 +182,26 @@ function entriesInLog(ledgers) {
     }, 0);
 }
 
-/** His latest commit subject across the sources, without its emoji */
-function lastRemark(ledgers) {
+const LEADING_EMOJI = /^(\p{Extended_Pictographic}\uFE0F?)\s*/u;
+
+/**
+ * His latest commit across the sources, as { emoji, said, at }: the subject
+ * split into its emoji and the rest. Null before any ledger remembers one.
+ */
+function latestEntry(ledgers) {
     const latest = LEDGER_SOURCES
         .map(source => ledgers[source])
         .filter(ledger => ledger && typeof ledger.lastSubject === 'string' && ledger.lastSubject.trim() && validDate(ledger.lastEntryAt))
         .sort((a, b) => Date.parse(b.lastEntryAt) - Date.parse(a.lastEntryAt))[0];
-    if (!latest) return '';
-    const said = latest.lastSubject.replace(/^\p{Extended_Pictographic}️?\s*/u, '');
-    return `My latest remark, ${longDate(validDate(latest.lastEntryAt))}: *${escapeMarkdown(said)}*`;
+    if (!latest) return null;
+    const subject = latest.lastSubject.replace(/\s+/g, ' ').trim();
+    const emoji = (subject.match(LEADING_EMOJI) || [])[1] || null;
+    return { emoji, said: subject.replace(LEADING_EMOJI, ''), at: validDate(latest.lastEntryAt) };
+}
+
+function lastRemark(ledgers) {
+    const latest = latestEntry(ledgers);
+    return latest ? `My latest remark, ${longDate(latest.at)}: *${escapeMarkdown(latest.said)}*` : '';
 }
 
 /** "July 2026", from a "2026-07" month key */
@@ -242,12 +253,17 @@ function lastWatched(watching) {
     return times.length ? Math.max(...times) : null;
 }
 
-/** One dry line under the ledger. Only known dates make a week quiet, as on the site. */
-function remark(coffee, watching, now) {
+/** No coffee and nothing watched for a week. Only known dates make a week quiet, as on the site. */
+function isQuietWeek(coffee, watching, now) {
     const coffeeAt = validDate(coffee.lastVisitAt);
     const watchedAt = lastWatched(watching);
     const stale = time => time !== null && now - time > QUIET_DAYS * DAY_MS;
-    if (coffeeAt && stale(coffeeAt.getTime()) && stale(watchedAt)) {
+    return !!coffeeAt && stale(coffeeAt.getTime()) && stale(watchedAt);
+}
+
+/** One dry line under the ledger */
+function remark(coffee, watching, now) {
+    if (isQuietWeek(coffee, watching, now)) {
         return 'A quiet week. I have dusted regardless.';
     }
     if (isCount(coffee.freeBeveragesAvailable) && coffee.freeBeveragesAvailable >= RESERVE_NUDGE) {
@@ -320,14 +336,20 @@ async function fetchJson(name) {
     throw lastError;
 }
 
-async function main() {
+/** Everything the README and his status are made from */
+async function fetchHousehold() {
     const [coffee, watching, sponsors, spotify, ...own] = await Promise.all([
         'coffee-stats.json', 'watching.json', 'sponsors.json', 'spotify-data.json',
         ...LEDGER_SOURCES.map(source => `ledger/${source}.json`),
     ].map(fetchJson));
     const ledgers = Object.fromEntries(LEDGER_SOURCES.map((source, i) => [source, own[i]]));
+    return { coffee, watching, sponsors, spotify, ledgers };
+}
+
+async function main() {
+    const household = await fetchHousehold();
     const now = new Date();
-    fs.writeFileSync(README_PATH, renderReadme({ coffee, watching, sponsors, spotify, ledgers }, now));
+    fs.writeFileSync(README_PATH, renderReadme(household, now));
     process.stdout.write(commitMessage(now, process.env.ROUND));
 }
 
@@ -338,4 +360,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { renderReadme, commitMessage, dayOfService, escapeMarkdown, remark };
+module.exports = { renderReadme, commitMessage, dayOfService, escapeMarkdown, remark, fetchHousehold, isQuietWeek, latestEntry };

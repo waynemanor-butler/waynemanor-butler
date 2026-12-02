@@ -15,13 +15,14 @@ on:
     - cron: '23 5 * * *'   # morning: 07:23 SAST, off the hour, when runs start more reliably
     - cron: '0 17 * * *'   # evening: 19:00 SAST, after the day's coffee runs (the last is 18:00 SAST)
   workflow_dispatch:         # Manual trigger
-  # When the renderer changes, redo the README straight away. Can't loop: the
-  # workflow's own commits only touch README.md, and pushes made with
+  # When the renderer or status changes, redo them straight away. Can't loop:
+  # the workflow's own commits only touch README.md, and pushes made with
   # GITHUB_TOKEN don't trigger workflows.
   push:
     branches: [main]
     paths:
       - render.js
+      - status.js
       - .github/workflows/inspect.yml
 
 # One run at a time, so two runs can't race to push the README
@@ -66,3 +67,12 @@ jobs:
           git commit -m "$MSG"
           git pull --rebase origin main
           git push
+
+      # After the README, so a status that can't be set never costs the
+      # day's commit. Skips itself until BUTLER_STATUS_TOKEN exists: a
+      # classic token from his account with the user scope.
+      - name: Set his status
+        env:
+          BUTLER_STATUS_TOKEN: ${{ secrets.BUTLER_STATUS_TOKEN }}
+          ROUND: ${{ github.event.schedule == '23 5 * * *' && 'morning' || 'evening' }}
+        run: node status.js
