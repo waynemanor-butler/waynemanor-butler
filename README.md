@@ -27,6 +27,6 @@ In service since 10 June 2026. Today is day 177, and my log runs to 35 entries.
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 7 days |
+| 🎧 Longest at the top | Francois van Coke, 8 days |
 
-<sub>Last inspected 3 December 2026 at 07:13 SAST. All in order.</sub>
+<sub>Last inspected 3 December 2026 at 20:37 SAST. All in order.</sub>
