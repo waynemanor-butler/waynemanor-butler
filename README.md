@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 181, and my log runs to 35 entries.
+In service since 10 June 2026. Today is day 181, and my log runs to 36 entries.
 
 #### The household ledger
 
@@ -17,8 +17,10 @@ In service since 10 June 2026. Today is day 181, and my log runs to 35 entries.
 | 📼 Now watching | House, S3E23 (69 of 177)<br>The Terminal List, S2E1 (9 of 16) |
 | 📼 Last finished | The Celebrity Traitors, 19 episodes. Finished 24 November 2026. |
 | 🎬 Last film | Mr. Magoo (1997), 27 November 2026 |
-| 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Nagmerries (Bye Bye Baby). |
+| 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Victor Ludorum. |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
+
+My latest remark, 7 December 2026: *New favourite: Victor Ludorum by Francois van Coke. Some days you just can't get rid of a song, sir.*
 
 #### For the record
 
@@ -27,6 +29,6 @@ In service since 10 June 2026. Today is day 181, and my log runs to 35 entries.
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 11 days |
+| 🎧 Longest at the top | Francois van Coke, 12 days |
 
-<sub>Last inspected 7 December 2026 at 01:03 SAST. All in order.</sub>
+<sub>Last inspected 7 December 2026 at 19:13 SAST. All in order.</sub>
