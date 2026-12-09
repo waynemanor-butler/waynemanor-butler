@@ -29,6 +29,6 @@ My latest remark, 7 December 2026: *New favourite: Victor Ludorum by Francois va
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 13 days |
+| 🎧 Longest at the top | Francois van Coke, 14 days |
 
-<sub>Last inspected 9 December 2026 at 04:16 SAST. A quiet week. I have dusted regardless.</sub>
+<sub>Last inspected 9 December 2026 at 21:05 SAST. A quiet week. I have dusted regardless.</sub>
