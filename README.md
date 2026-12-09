@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 182, and my log runs to 36 entries.
+In service since 10 June 2026. Today is day 183, and my log runs to 36 entries.
 
 #### The household ledger
 
@@ -31,4 +31,4 @@ My latest remark, 7 December 2026: *New favourite: Victor Ludorum by Francois va
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 13 days |
 
-<sub>Last inspected 8 December 2026 at 18:52 SAST. All in order.</sub>
+<sub>Last inspected 9 December 2026 at 04:16 SAST. A quiet week. I have dusted regardless.</sub>
