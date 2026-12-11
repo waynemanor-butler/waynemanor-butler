@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 184, and my log runs to 37 entries.
+In service since 10 June 2026. Today is day 185, and my log runs to 38 entries.
 
 #### The household ledger
 
@@ -14,13 +14,13 @@ In service since 10 June 2026. Today is day 184, and my log runs to 37 entries.
 | --- | --- |
 | ☕ Coffee | 161 visits. Card at 0 of 10. 1 free cup in reserve, 31 redeemed. |
 | ☕ Last visit | 14 November 2026 |
-| 📼 Now watching | House, S3E23 (69 of 177)<br>The Terminal List, S2E1 (9 of 16) |
+| 📼 Now watching | House (69 of 177)<br>The Terminal List (9 of 16) |
 | 📼 Last finished | The Celebrity Traitors, 19 episodes. Finished 24 November 2026. |
 | 🎬 Last film | You've Got Mail (1998), 7 December 2026 |
 | 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Victor Ludorum. |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-My latest remark, 10 December 2026: *You've Got Mail watched. I trust the popcorn held up, sir.*
+My latest remark, 11 December 2026: *The Videos folder has been tidied. Some things are best left on the shelf.*
 
 #### For the record
 
@@ -31,4 +31,4 @@ My latest remark, 10 December 2026: *You've Got Mail watched. I trust the popcor
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 15 days |
 
-<sub>Last inspected 10 December 2026 at 22:59 SAST. All in order.</sub>
+<sub>Last inspected 11 December 2026 at 10:19 SAST. All in order.</sub>
