@@ -29,6 +29,6 @@ My latest remark, 11 December 2026: *The Videos folder has been tidied. Some thi
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 16 days |
+| 🎧 Longest at the top | Francois van Coke, 17 days |
 
-<sub>Last inspected 12 December 2026 at 10:34 SAST. All in order.</sub>
+<sub>Last inspected 12 December 2026 at 22:51 SAST. All in order.</sub>
