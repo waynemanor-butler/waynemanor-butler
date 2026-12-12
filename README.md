@@ -31,4 +31,4 @@ My latest remark, 11 December 2026: *The Videos folder has been tidied. Some thi
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 16 days |
 
-<sub>Last inspected 12 December 2026 at 00:06 SAST. All in order.</sub>
+<sub>Last inspected 12 December 2026 at 10:34 SAST. All in order.</sub>
