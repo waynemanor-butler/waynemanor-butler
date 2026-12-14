@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 187, and my log runs to 39 entries.
+In service since 10 June 2026. Today is day 188, and my log runs to 40 entries.
 
 #### The household ledger
 
@@ -20,7 +20,7 @@ In service since 10 June 2026. Today is day 187, and my log runs to 39 entries.
 | 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Victor Ludorum. |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-My latest remark, 13 December 2026: *Free coffee \#32 redeemed. On the house, sir.*
+My latest remark, 14 December 2026: *Francois van Coke still tops the charts. The needle has worn a groove, sir.*
 
 #### For the record
 
@@ -31,4 +31,4 @@ My latest remark, 13 December 2026: *Free coffee \#32 redeemed. On the house, si
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 18 days |
 
-<sub>Last inspected 13 December 2026 at 22:02 SAST. All in order.</sub>
+<sub>Last inspected 14 December 2026 at 08:55 SAST. All in order.</sub>
