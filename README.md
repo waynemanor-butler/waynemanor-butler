@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 188, and my log runs to 40 entries.
+In service since 10 June 2026. Today is day 189, and my log runs to 40 entries.
 
 #### The household ledger
 
@@ -29,6 +29,6 @@ My latest remark, 14 December 2026: *Francois van Coke still tops the charts. Th
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 18 days |
+| 🎧 Longest at the top | Francois van Coke, 19 days |
 
-<sub>Last inspected 14 December 2026 at 08:55 SAST. All in order.</sub>
+<sub>Last inspected 15 December 2026 at 00:54 SAST. All in order.</sub>
