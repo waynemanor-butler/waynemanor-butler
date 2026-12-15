@@ -31,4 +31,4 @@ My latest remark, 14 December 2026: *Francois van Coke still tops the charts. Th
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 19 days |
 
-<sub>Last inspected 15 December 2026 at 00:54 SAST. All in order.</sub>
+<sub>Last inspected 15 December 2026 at 15:09 SAST. All in order.</sub>
