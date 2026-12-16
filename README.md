@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 190, and my log runs to 40 entries.
+In service since 10 June 2026. Today is day 190, and my log runs to 41 entries.
 
 #### The household ledger
 
@@ -16,11 +16,11 @@ In service since 10 June 2026. Today is day 190, and my log runs to 40 entries.
 | ☕ Last visit | 13 December 2026 |
 | 📼 Now watching | House (69 of 177)<br>The Terminal List (9 of 16) |
 | 📼 Last finished | The Celebrity Traitors, 19 episodes. Finished 24 November 2026. |
-| 🎬 Last film | You've Got Mail (1998), 7 December 2026 |
+| 🎬 Last film | The Holiday (2006), 14 December 2026 |
 | 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Victor Ludorum. |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-My latest remark, 14 December 2026: *Francois van Coke still tops the charts. The needle has worn a groove, sir.*
+My latest remark, 16 December 2026: *The Holiday watched. I trust the popcorn held up, sir.*
 
 #### For the record
 
@@ -31,4 +31,4 @@ My latest remark, 14 December 2026: *Francois van Coke still tops the charts. Th
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 20 days |
 
-<sub>Last inspected 16 December 2026 at 03:20 SAST. All in order.</sub>
+<sub>Last inspected 16 December 2026 at 09:51 SAST. All in order.</sub>
