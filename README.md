@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 191, and my log runs to 42 entries.
+In service since 10 June 2026. Today is day 192, and my log runs to 42 entries.
 
 #### The household ledger
 
@@ -31,4 +31,4 @@ My latest remark, 17 December 2026: *Jingle All the Way watched. I have put the 
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 22 days |
 
-<sub>Last inspected 17 December 2026 at 22:56 SAST. All in order.</sub>
+<sub>Last inspected 18 December 2026 at 13:26 SAST. All in order.</sub>
