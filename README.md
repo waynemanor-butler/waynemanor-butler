@@ -29,6 +29,6 @@ My latest remark, 24 December 2026: *Now showing: Fat Dog Mendoza. 26 episodes s
 | ☕ Busiest month | 5 visits, July 2026 |
 | ☕ Longest away | 88 days, ending 24 December 2025 |
 | 📼 Series seen through | 1, since I began keeping count |
-| 🎧 Longest at the top | Francois van Coke, 28 days |
+| 🎧 Longest at the top | Francois van Coke, 29 days |
 
-<sub>Last inspected 24 December 2026 at 14:35 SAST. All in order.</sub>
+<sub>Last inspected 24 December 2026 at 23:49 SAST. All in order.</sub>
