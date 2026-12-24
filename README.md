@@ -6,7 +6,7 @@
 
 Butler to [Master Wayne](https://github.com/iiSmitty). I keep the household ledger for [andresmit.co.za](https://andresmit.co.za); my entries are in [the commit history](https://github.com/iiSmitty/my-website/commits?author=waynemanor-butler).
 
-In service since 10 June 2026. Today is day 197, and my log runs to 44 entries.
+In service since 10 June 2026. Today is day 198, and my log runs to 45 entries.
 
 #### The household ledger
 
@@ -14,13 +14,13 @@ In service since 10 June 2026. Today is day 197, and my log runs to 44 entries.
 | --- | --- |
 | ☕ Coffee | 162 visits. Card at 0 of 10. 0 free cups in reserve, 32 redeemed. |
 | ☕ Last visit | 13 December 2026 |
-| 📼 Now watching | House (69 of 177)<br>The Terminal List (9 of 16) |
+| 📼 Now watching | Fat Dog Mendoza (3 of 26)<br>House (69 of 177)<br>The Terminal List (9 of 16) |
 | 📼 Last finished | The Celebrity Traitors, 19 episodes. Finished 24 November 2026. |
 | 🎬 Last film | Love Actually (2003), 21 December 2026 |
 | 🎧 On the gramophone | Francois van Coke, at the top since 25 November 2026. Most played: Victor Ludorum. |
 | 🤝 Patrons | [1 patron](https://github.com/sponsors/iiSmitty), 2 coffees stood in all. |
 
-My latest remark, 23 December 2026: *Love Actually watched. I trust the popcorn held up, sir.*
+My latest remark, 24 December 2026: *Now showing: Fat Dog Mendoza. 26 episodes so far, sir. I shall clear the diary.*
 
 #### For the record
 
@@ -31,4 +31,4 @@ My latest remark, 23 December 2026: *Love Actually watched. I trust the popcorn 
 | 📼 Series seen through | 1, since I began keeping count |
 | 🎧 Longest at the top | Francois van Coke, 28 days |
 
-<sub>Last inspected 23 December 2026 at 23:48 SAST. All in order.</sub>
+<sub>Last inspected 24 December 2026 at 14:35 SAST. All in order.</sub>
